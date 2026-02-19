@@ -1,26 +1,7 @@
-# Ahmed Nasser | React Frontend Developer
+# Ahmed Nasser | Software Developer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ahmednasser111&label=Profile%20views&color=0e75b6&style=flat)
 
-## 🌟 Professional Summary
-I am a highly skilled Frontend Developer specializing in React, TypeScript, and modern web technologies. With a strong foundation in UI/UX principles and a passion for clean, scalable code, I help businesses build fast, responsive, and user-friendly web applications.
-
-## 🎓 Education
-### Bachelor's Degree in Computer Science
-**Alexandria University** (2021 - 2025)
-- Relevant Coursework: 
-  - Data Structures
-  - Algorithms
-  - Database Systems
-  - Web Development
-  - Software Engineering
-
-### Open Source Development
-**Information Technology Institute (ITI)** (07-2024 – 08-2024)
-- Skills Learned: 
-  - Frontend: HTML, CSS, JavaScript
-  - Backend: PHP
-  - Database: MySQL
 ## 🛠 Technical Skills
 ### Programming Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -49,43 +30,8 @@ I am a highly skilled Frontend Developer specializing in React, TypeScript, and 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
-## 🚀 Featured Projects
-
-### [Fullstack todo list](https://fullstack-todo-list-smoky.vercel.app/login)
-- **Technologies**: React, TypeScript, Tailwind, Redux
-- [GitHub Repository](https://github.com/ahmednasser111/fullstack-todo-list)
-
-### [VS Code Clone](https://vs-code-clone-navy.vercel.app/)
-- **Technologies**: React, TypeScript, Tailwind, Redux
-- Developed a web-based clone of Visual Studio Code
-- Implemented dynamic file explorer and syntax highlighting
-- Efficient state management and responsive design
-- [GitHub Repository](https://github.com/ahmednasser111/vs-code-clone)
-
-### [Product Builder](https://product-builder-teal.vercel.app/)
-- **Technologies**: React, TypeScript, Tailwind
-- Created an application for managing product listings
-- Features include view, add, edit, and delete functionality
-- [GitHub Repository](https://github.com/ahmednasser111/product-builder)
-
-### Tic-Tac-Toe Game
-- **Technologies**: React, Next.js, TypeScript
-- Implemented a classic interactive Tic-Tac-Toe game
-- [GitHub Repository](https://github.com/ahmednasser111/tic-tac-toe-game)
-
-### Additional Projects
-- Quiz App (HTML, CSS, JavaScript)
-- Memory Game (HTML, CSS, JavaScript)
-- Guess Word Game (HTML, CSS, JavaScript)
-
 ## 📊 GitHub Statistics
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasser111&layout=compact&theme=radical)
-
-## 🤝 Professional Highlights
-- Experienced in developing responsive and interactive web applications
-- Strong problem-solving skills with a versatile programming background
-- Committed to writing clean, efficient, and maintainable code
-- Passionate about mobile-first development and RESTful API integration
 
 ## 💼 Services
 I offer the following services:
